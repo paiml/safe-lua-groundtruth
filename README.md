@@ -19,10 +19,6 @@ Designed as a reference implementation verified by PMAT CB-600 compliance checks
 
 ## Documentation
 
-The full reference book is available at
-[https://paiml.github.io/safe-lua-groundtruth](https://paiml.github.io/safe-lua-groundtruth)
-(deployed via GitHub Pages on tag push).
-
 Build locally:
 
 ```bash
